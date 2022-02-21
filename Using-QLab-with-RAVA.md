@@ -102,6 +102,10 @@ While it would be cool for future use, commands such as `\textit{}` or `\textbf{
 # Getting Started with QLab
 
 Once the QLab license is activated, you have a lot to do. I'll help you here with the basics, but odds are you probably need to play around with it yourself if you want to do something more complicated. Otherwise you can check out the QLab file for previous projects. 
+
+## Before opening QLab
+* **Change the projector backgrounds to black!**. Alternatively insert a black page in QLab, but changing the projector backgrounds to black is easier on the computer!
+
 ## Creating a Project and Video Surfaces
 
 First thing you want to do is to create a new project, put it in the `qlab` folder of your project and set up your video surfaces. In the video below, you can see how to do it. If you have two projectors running, make sure to make three video surfaces. One surface for each projector and one surface, where you have both projectors.
@@ -109,6 +113,8 @@ First thing you want to do is to create a new project, put it in the `qlab` fold
 1 | 2 | 3 | 4 | 5 
 :-:|:-:|:-:|:-:|:-:|
 ![Image 1](https://user-images.githubusercontent.com/35364024/154849236-350a2a7c-a7de-4fcf-adeb-4f7ac263af71.png)|![Image 2](https://user-images.githubusercontent.com/35364024/154849244-174733a5-299f-4631-875d-508408a1c542.png)|![Image 3](https://user-images.githubusercontent.com/35364024/154849259-ba56c1a4-b7bc-420d-8ce0-7a5dffaa8cd0.png)|![Image 4](https://user-images.githubusercontent.com/35364024/154849279-bdf05cda-d777-4bb8-bce5-f55b373143e6.png)|![Image 5](https://user-images.githubusercontent.com/35364024/154849293-c89a4935-1f22-4a46-bdd6-9bc9c01e410d.png)
+
+
 
 ## Adding lyrics
 
