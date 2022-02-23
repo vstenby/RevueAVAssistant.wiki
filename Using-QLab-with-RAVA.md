@@ -122,5 +122,7 @@ First thing you want to do is to create a new project, put it in the `qlab` fold
 
 ## Adding music and sound effects
 
+## Important Stuff to Write About:
 
+* Make sure that your images aren't the one in trash. 
 
